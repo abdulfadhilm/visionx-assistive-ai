@@ -110,7 +110,7 @@ The `.venv/` folder, Python cache files, local backup files, and downloaded mode
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/abdulfadhil/visionx-assistive-ai.git
+git clone https://github.com/abdulfadhilm/visionx-assistive-ai.git
 cd visionx-assistive-ai
 ```
 
